@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/frontPieceClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/unlucky1Class.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -39,7 +39,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.frontPieceClass">
+  <component name="RunManager" selected="Application.unlucky1Class">
     <configuration name="frontPieceClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="frontPieceClass" />
       <module name="ArrayOne" />
@@ -61,13 +61,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="plusTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="plusTwoClass" />
-      <module name="ArrayOne" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="swapEndsClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="swapEndsClass" />
       <module name="ArrayOne" />
@@ -75,13 +68,20 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="unlucky1Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="unlucky1Class" />
+      <module name="ArrayOne" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.unlucky1Class" />
         <item itemvalue="Application.frontPieceClass" />
         <item itemvalue="Application.maxTripleClass" />
         <item itemvalue="Application.midThreeClass" />
         <item itemvalue="Application.swapEndsClass" />
-        <item itemvalue="Application.plusTwoClass" />
       </list>
     </recent_temporary>
   </component>
@@ -255,7 +255,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798467217780</updated>
     </task>
-    <option name="localTasksCounter" value="24" />
+    <task id="LOCAL-00024" summary="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set.">
+      <created>1798470148493</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1798470148493</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -280,6 +287,7 @@
     <MESSAGE value="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for midThreeClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set." />
+    <MESSAGE value="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set." />
   </component>
 </project>
