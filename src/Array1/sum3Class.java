@@ -1,3 +1,5 @@
+package Array1;
+
 public class sum3Class {
     public static void main(String[] args) {
         int[] threeArr = new int[] {1, 2, 3};

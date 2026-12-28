@@ -1,3 +1,5 @@
+package Array1;
+
 public class midThreeClass {
     public static void main(String[] args) {
         int[] arr5 = new int[] {1, 2, 3, 4, 5};

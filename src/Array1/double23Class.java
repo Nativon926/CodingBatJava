@@ -1,3 +1,5 @@
+package Array1;
+
 public class double23Class {
     public static void main(String[] args) {
         int[] testT = new int[] {3,3,2};

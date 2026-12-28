@@ -1,3 +1,5 @@
+package Array1;
+
 public class maxEnd3Class {
     public static void main(String[] args) {
         int[] testArr = new int[] {1, 2, 3};

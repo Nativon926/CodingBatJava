@@ -1,3 +1,5 @@
+package Array1;
+
 public class start1Class {
     public static void main(String[] args) {
         int[] arr1 = new int[]{1, 2, 3};

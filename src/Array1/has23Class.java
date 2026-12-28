@@ -1,3 +1,5 @@
+package Array1;
+
 public class has23Class {
     public static void main(String[] args) {
         int[] trueArr = new int[] {3, 4};

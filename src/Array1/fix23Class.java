@@ -1,3 +1,5 @@
+package Array1;
+
 public class fix23Class {
     public static void main(String[] args) {
         int[] testT = new int[] {1, 2, 3};

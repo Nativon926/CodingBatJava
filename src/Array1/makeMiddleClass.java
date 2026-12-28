@@ -1,3 +1,5 @@
+package Array1;
+
 public class makeMiddleClass {
     public static void main(String[] args) {
         int[] arr4 = new int[]{1, 2, 3, 4};

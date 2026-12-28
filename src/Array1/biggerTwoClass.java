@@ -1,3 +1,5 @@
+package Array1;
+
 public class biggerTwoClass {
     public static void main(String[] args) {
         int[] firstArr = new int[]{1, 2};

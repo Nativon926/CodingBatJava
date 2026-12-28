@@ -1,3 +1,5 @@
+package Array1;
+
 public class make2Class {
     public static void main(String[] args) {
         int[] a = new int[] {4, 5};

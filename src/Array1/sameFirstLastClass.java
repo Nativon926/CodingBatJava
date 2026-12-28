@@ -1,3 +1,5 @@
+package Array1;
+
 public class sameFirstLastClass {
     public static void main(String[] args) {
         int [] testArr = new int [] {1, 2, 3};

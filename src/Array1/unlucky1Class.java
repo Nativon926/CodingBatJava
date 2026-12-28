@@ -1,3 +1,5 @@
+package Array1;
+
 public class unlucky1Class {
     public static void main(String[] args) {
         int[] unluckyArr = new int[] {1, 3, 2};

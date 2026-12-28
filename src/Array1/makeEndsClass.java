@@ -1,3 +1,5 @@
+package Array1;
+
 public class makeEndsClass {
     public static void main(String[] args) {
         int[] oneArr = new int[] {1};

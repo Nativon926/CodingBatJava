@@ -1,3 +1,5 @@
+package Array1;
+
 public class commonEndClass {
     public static void main(String[] args) {
         int[] first = new int[] {1, 2, 3};
