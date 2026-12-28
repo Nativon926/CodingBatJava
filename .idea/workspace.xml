@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for sum3Class problem on CodingBat Java Array-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/rotateLeft3Class.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/reverse3Class.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +39,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.rotateLeft3Class">
+  <component name="RunManager" selected="Application.reverse3Class">
     <configuration name="commonEndClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="commonEndClass" />
       <module name="ArrayOne" />
@@ -46,8 +47,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="firstLast6" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="firstLast6" />
+    <configuration name="reverse3Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="reverse3Class" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -76,11 +77,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.reverse3Class" />
         <item itemvalue="Application.rotateLeft3Class" />
         <item itemvalue="Application.sum3Class" />
         <item itemvalue="Application.commonEndClass" />
         <item itemvalue="Application.sameFirstLastClass" />
-        <item itemvalue="Application.firstLast6" />
       </list>
     </recent_temporary>
   </component>
@@ -142,7 +143,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798423864926</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set.">
+      <created>1798424386272</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1798424386272</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -151,6 +159,7 @@
     <MESSAGE value="Solution for makePiClass problems on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for commonEndClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for sum3Class problem on CodingBat Java Array-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for sum3Class problem on CodingBat Java Array-1 Problem set." />
+    <MESSAGE value="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set." />
   </component>
 </project>
