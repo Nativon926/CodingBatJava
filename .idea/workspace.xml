@@ -4,38 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Created a folder for the CodingBat Java Logic-1 problems and pushing the solution for cigarPartyClass.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/dateFashionClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ArrayOne.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CodingBatJava.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/biggerTwoClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/biggerTwoClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/commonEndClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/commonEndClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/double23Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/double23Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/firstLast6.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/firstLast6.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/fix23Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/fix23Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/front11Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/front11Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frontPieceClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/frontPieceClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/has23Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/has23Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/make2Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/make2Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/makeEndsClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/makeEndsClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/makeLast.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/makeLast.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/makeMiddleClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/makeMiddleClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/makePiClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/makePiClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/maxEnd3Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/maxEnd3Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/maxTripleClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/maxTripleClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/midThreeClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/midThreeClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/middleWayClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/middleWayClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/no23Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/no23Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/plusTwoClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/plusTwoClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/reverse3Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/reverse3Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/rotateLeft3Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/rotateLeft3Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/sameFirstLastClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/sameFirstLastClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/start1Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/start1Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/sum2Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/sum2Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/sum3Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/sum3Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/swapEndsClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/swapEndsClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/unlucky1Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Array1/unlucky1Class.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/squirrelPlayClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -349,11 +319,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798488377771</updated>
     </task>
-    <option name="localTasksCounter" value="29" />
+    <task id="LOCAL-00029" summary="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well.">
+      <created>1798488943774</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1798488943774</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for sameFirstLastClass problems on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for makePiClass problems on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for commonEndClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for sum3Class problem on CodingBat Java Array-1 Problem set." />
@@ -378,6 +354,7 @@
     <MESSAGE value="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!" />
     <MESSAGE value="Every problem within the CodingBat Java Array-1" />
     <MESSAGE value="Created a folder for the CodingBat Java Logic-1 problems and pushing the solution for cigarPartyClass." />
-    <option name="LAST_COMMIT_MESSAGE" value="Created a folder for the CodingBat Java Logic-1 problems and pushing the solution for cigarPartyClass." />
+    <MESSAGE value="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well." />
+    <option name="LAST_COMMIT_MESSAGE" value="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well." />
   </component>
 </project>
