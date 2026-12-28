@@ -38,16 +38,9 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.makeMiddleClass">
+  <component name="RunManager" selected="Application.plusTwoClass">
     <configuration name="biggerTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="biggerTwoClass" />
-      <module name="ArrayOne" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="double23Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="double23Class" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -67,6 +60,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="plusTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="plusTwoClass" />
+      <module name="ArrayOne" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="start1Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="start1Class" />
       <module name="ArrayOne" />
@@ -76,11 +76,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.plusTwoClass" />
         <item itemvalue="Application.makeMiddleClass" />
         <item itemvalue="Application.biggerTwoClass" />
         <item itemvalue="Application.start1Class" />
         <item itemvalue="Application.fix23Class" />
-        <item itemvalue="Application.double23Class" />
       </list>
     </recent_temporary>
   </component>
