@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for unlucky1Class problem on CodingBat Java Array-1 Problem set.&#10;&#10;I am unsure if this is the actual solution due to the outside of the front 2 or last two position is hardcoded in. &#10;&#10;I may return to try a different position.&#10;I misunderstood what the question was asking at first which resulted in this.">
-      <change afterPath="$PROJECT_DIR$/src/make2Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!">
+      <change afterPath="$PROJECT_DIR$/src/front11Class.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -269,7 +268,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798472755625</updated>
     </task>
-    <option name="localTasksCounter" value="26" />
+    <task id="LOCAL-00026" summary="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!">
+      <created>1798486772452</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1798486772452</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -296,6 +302,7 @@
     <MESSAGE value="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for unlucky1Class problem on CodingBat Java Array-1 Problem set.&#10;&#10;I am unsure if this is the actual solution due to the outside of the front 2 or last two position is hardcoded in. &#10;&#10;I may return to try a different position.&#10;I misunderstood what the question was asking at first which resulted in this." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for unlucky1Class problem on CodingBat Java Array-1 Problem set.&#10;&#10;I am unsure if this is the actual solution due to the outside of the front 2 or last two position is hardcoded in. &#10;&#10;I may return to try a different position.&#10;I misunderstood what the question was asking at first which resulted in this." />
+    <MESSAGE value="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!" />
   </component>
 </project>
