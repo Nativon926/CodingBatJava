@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for middleWayClass &amp; makeEndsClass problems on CodingBat Java Array-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/no23Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for no23Class problem on CodingBat Java Array-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/makeLast.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,7 +38,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.no23Class">
+  <component name="RunManager" selected="Application.makeLast">
     <configuration name="has23Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="has23Class" />
       <module name="ArrayOne" />
@@ -49,6 +48,13 @@
     </configuration>
     <configuration name="makeEndsClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="makeEndsClass" />
+      <module name="ArrayOne" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="makeLast" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="makeLast" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -68,20 +74,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="sum2Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="sum2Class" />
-      <module name="ArrayOne" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.makeLast" />
         <item itemvalue="Application.no23Class" />
         <item itemvalue="Application.has23Class" />
         <item itemvalue="Application.makeEndsClass" />
         <item itemvalue="Application.middleWayClass" />
-        <item itemvalue="Application.sum2Class" />
       </list>
     </recent_temporary>
   </component>
@@ -178,7 +177,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798428252716</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Solution for no23Class problem on CodingBat Java Array-1 Problem set.">
+      <created>1798461153806</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1798461153806</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -192,6 +198,7 @@
     <MESSAGE value="Solution for maxEnd3Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for sum2Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for middleWayClass &amp; makeEndsClass problems on CodingBat Java Array-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for middleWayClass &amp; makeEndsClass problems on CodingBat Java Array-1 Problem set." />
+    <MESSAGE value="Solution for no23Class problem on CodingBat Java Array-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for no23Class problem on CodingBat Java Array-1 Problem set." />
   </component>
 </project>
