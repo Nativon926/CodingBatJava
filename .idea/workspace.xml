@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for midThreeClass problem on CodingBat Java Array-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/maxTripleClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/frontPieceClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,9 +39,9 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.maxTripleClass">
-    <configuration name="makeMiddleClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="makeMiddleClass" />
+  <component name="RunManager" selected="Application.frontPieceClass">
+    <configuration name="frontPieceClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="frontPieceClass" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -76,11 +77,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.frontPieceClass" />
         <item itemvalue="Application.maxTripleClass" />
         <item itemvalue="Application.midThreeClass" />
         <item itemvalue="Application.swapEndsClass" />
         <item itemvalue="Application.plusTwoClass" />
-        <item itemvalue="Application.makeMiddleClass" />
       </list>
     </recent_temporary>
   </component>
@@ -247,7 +248,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798466605288</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set.">
+      <created>1798467217780</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1798467217780</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -271,6 +279,7 @@
     <MESSAGE value="Solution for plusTwoClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for midThreeClass problem on CodingBat Java Array-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for midThreeClass problem on CodingBat Java Array-1 Problem set." />
+    <MESSAGE value="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set." />
   </component>
 </project>
