@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for start1Class problem on CodingBat Java Array-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/biggerTwoClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/makeMiddleClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +38,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.biggerTwoClass">
+  <component name="RunManager" selected="Application.makeMiddleClass">
     <configuration name="biggerTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="biggerTwoClass" />
       <module name="ArrayOne" />
@@ -60,8 +60,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="makeLast" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="makeLast" />
+    <configuration name="makeMiddleClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="makeMiddleClass" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -76,11 +76,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.makeMiddleClass" />
         <item itemvalue="Application.biggerTwoClass" />
         <item itemvalue="Application.start1Class" />
         <item itemvalue="Application.fix23Class" />
         <item itemvalue="Application.double23Class" />
-        <item itemvalue="Application.makeLast" />
       </list>
     </recent_temporary>
   </component>
@@ -212,7 +212,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798463929741</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set.">
+      <created>1798464462489</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1798464462489</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -231,6 +238,7 @@
     <MESSAGE value="Solution for double23Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for fix23Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for start1Class problem on CodingBat Java Array-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for start1Class problem on CodingBat Java Array-1 Problem set." />
+    <MESSAGE value="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set." />
   </component>
 </project>
