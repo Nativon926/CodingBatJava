@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/squirrelPlayClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/caughtSpeedingClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -326,11 +326,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798488943774</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set.">
+      <created>1798489472552</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1798489472552</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for makePiClass problems on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for commonEndClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for sum3Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set." />
@@ -355,6 +361,7 @@
     <MESSAGE value="Every problem within the CodingBat Java Array-1" />
     <MESSAGE value="Created a folder for the CodingBat Java Logic-1 problems and pushing the solution for cigarPartyClass." />
     <MESSAGE value="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well." />
-    <option name="LAST_COMMIT_MESSAGE" value="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well." />
+    <MESSAGE value="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set." />
   </component>
 </project>
