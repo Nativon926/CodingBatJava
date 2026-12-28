@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for plusTwoClass problem on CodingBat Java Array-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/swapEndsClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/midThreeClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +38,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.swapEndsClass">
+  <component name="RunManager" selected="Application.midThreeClass">
     <configuration name="biggerTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="biggerTwoClass" />
       <module name="ArrayOne" />
@@ -53,15 +53,15 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="plusTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="plusTwoClass" />
+    <configuration name="midThreeClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="midThreeClass" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="start1Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="start1Class" />
+    <configuration name="plusTwoClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="plusTwoClass" />
       <module name="ArrayOne" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -76,11 +76,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.midThreeClass" />
         <item itemvalue="Application.swapEndsClass" />
         <item itemvalue="Application.plusTwoClass" />
         <item itemvalue="Application.makeMiddleClass" />
         <item itemvalue="Application.biggerTwoClass" />
-        <item itemvalue="Application.start1Class" />
       </list>
     </recent_temporary>
   </component>
@@ -233,7 +233,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798465206053</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set.">
+      <created>1798465506088</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1798465506088</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -255,6 +262,7 @@
     <MESSAGE value="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for makeMiddleClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for plusTwoClass problem on CodingBat Java Array-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for plusTwoClass problem on CodingBat Java Array-1 Problem set." />
+    <MESSAGE value="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set." />
   </component>
 </project>
