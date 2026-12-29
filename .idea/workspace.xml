@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for loneSumClass from CodingBat Java Logic-1 Problem set. &#10;They solved this problem differently by creating a sum variable and only adding the letter to that sum if there's no duplicates. This solution reduces the amount of lines, but does add a variable to the solution which might take up memory unecessarily. I don't know if that's an issue or not, but something I noticed.">
-      <change afterPath="$PROJECT_DIR$/src/Logic2/luckySumClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/Logic2/roundSumClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -127,20 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00008" summary="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set.">
-      <created>1798424386272</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1798424386272</updated>
-    </task>
-    <task id="LOCAL-00009" summary="Solution for reverse3Class problem on CodingBat Java Array-1 Problem set.">
-      <created>1798425693792</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1798425693792</updated>
     </task>
     <task id="LOCAL-00010" summary="Solution for maxEnd3Class problem on CodingBat Java Array-1 Problem set.">
       <created>1798426183555</created>
@@ -471,12 +458,24 @@
       <option name="project" value="LOCAL" />
       <updated>1798544417609</updated>
     </task>
-    <option name="localTasksCounter" value="57" />
+    <task id="LOCAL-00057" summary="Solution for luckySumClass from CodingBat Java Logic-1 Problem set.">
+      <created>1798544679321</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1798544679321</updated>
+    </task>
+    <task id="LOCAL-00058" summary="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set.">
+      <created>1798544946784</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1798544946784</updated>
+    </task>
+    <option name="localTasksCounter" value="59" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for love6Class complete from CodingBat Java Logic-1 Problem set.&#10;Had forgotten to include b - a == 6 at first which is important to remember for future problems that differences can be found in two different ways between two numbers while sum can only be made one way." />
-    <MESSAGE value="Solution for in1to10 complete from CodingBat Java Logic-1 Problem set.&#10;Struggled with outsideMode being true but being inside the range would return true when it should return false. Had to include !outsideMode to catch that case, unsure if there is a better more precise way." />
     <MESSAGE value="Solution for specialElevenClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for more20Class from CodingBat Java Logic-1 Problem set.&#10;This problem I struggled with because I forgot the order of operations, I was having 1 % 20 happen first instead of ( n - 2) which was messing up the logic! Certainly will need to remember my parenthesis moving forward." />
     <MESSAGE value="Solution for old35Class from CodingBat Java Logic-1 Problem set.&#10;Learned the symbol for XOR is ^." />
@@ -500,6 +499,8 @@
     <MESSAGE value="Solution for sumLimitClass from CodingBat Java Logic-1 Problem set. &#10;I am confused by the question accepting a for anything other than when the sum is not the same digits as a since the question seemed to not want that? But I've surely misunderstood.&#10;All problems from Java Logic-1 set are complete!&#10;Good job!" />
     <MESSAGE value="Solution for makeBricksClass from CodingBat Java Logic-1 Problem set. &#10;Had to look up the hints due to feeling like I was writing too many lines for every little possible case.&#10;There are far less cases that make the problem impossible, and once you discover those, you have the answer. Simply, but harder than it looks!" />
     <MESSAGE value="Solution for loneSumClass from CodingBat Java Logic-1 Problem set. &#10;They solved this problem differently by creating a sum variable and only adding the letter to that sum if there's no duplicates. This solution reduces the amount of lines, but does add a variable to the solution which might take up memory unecessarily. I don't know if that's an issue or not, but something I noticed." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for loneSumClass from CodingBat Java Logic-1 Problem set. &#10;They solved this problem differently by creating a sum variable and only adding the letter to that sum if there's no duplicates. This solution reduces the amount of lines, but does add a variable to the solution which might take up memory unecessarily. I don't know if that's an issue or not, but something I noticed." />
+    <MESSAGE value="Solution for luckySumClass from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set." />
   </component>
 </project>
