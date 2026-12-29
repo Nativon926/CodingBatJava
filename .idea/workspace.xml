@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/Logic2/roundSumClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for roundSumClass from CodingBat Java Logic-2 Problem set.&#10;I had forgotten to include 5 when rounding up which caused some tests to fail, otherwise writing out the problem on paper helped me solve this.">
+      <change afterPath="$PROJECT_DIR$/src/Logic2/closeFarClass.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,13 +44,13 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.lessBy10Class">
-    <configuration name="dateFashionClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Logic1.dateFashionClass" />
+  <component name="RunManager" selected="Application.closeFarClass">
+    <configuration name="closeFarClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Logic2.closeFarClass" />
       <module name="CodingBatJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Logic1.*" />
+          <option name="PATTERN" value="Logic2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -112,11 +112,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.closeFarClass" />
         <item itemvalue="Application.lessBy10Class" />
         <item itemvalue="Application.lastDigitClass" />
         <item itemvalue="Application.more20Class" />
         <item itemvalue="Application.in1To10Class" />
-        <item itemvalue="Application.dateFashionClass" />
       </list>
     </recent_temporary>
   </component>
@@ -128,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00010" summary="Solution for maxEnd3Class problem on CodingBat Java Array-1 Problem set.">
-      <created>1798426183555</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1798426183555</updated>
     </task>
     <task id="LOCAL-00011" summary="Solution for sum2Class problem on CodingBat Java Array-1 Problem set.">
       <created>1798427069339</created>
@@ -472,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798544946784</updated>
     </task>
-    <option name="localTasksCounter" value="59" />
+    <task id="LOCAL-00059" summary="Solution for roundSumClass from CodingBat Java Logic-2 Problem set.&#10;I had forgotten to include 5 when rounding up which caused some tests to fail, otherwise writing out the problem on paper helped me solve this.">
+      <created>1798545399954</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1798545399954</updated>
+    </task>
+    <option name="localTasksCounter" value="60" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for specialElevenClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for more20Class from CodingBat Java Logic-1 Problem set.&#10;This problem I struggled with because I forgot the order of operations, I was having 1 % 20 happen first instead of ( n - 2) which was messing up the logic! Certainly will need to remember my parenthesis moving forward." />
     <MESSAGE value="Solution for old35Class from CodingBat Java Logic-1 Problem set.&#10;Learned the symbol for XOR is ^." />
     <MESSAGE value="Solution for less20Class from CodingBat Java Logic-1 Problem set." />
@@ -501,6 +500,7 @@
     <MESSAGE value="Solution for loneSumClass from CodingBat Java Logic-1 Problem set. &#10;They solved this problem differently by creating a sum variable and only adding the letter to that sum if there's no duplicates. This solution reduces the amount of lines, but does add a variable to the solution which might take up memory unecessarily. I don't know if that's an issue or not, but something I noticed." />
     <MESSAGE value="Solution for luckySumClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for noTeenSumClass from CodingBat Java Logic-2 Problem set." />
+    <MESSAGE value="Solution for roundSumClass from CodingBat Java Logic-2 Problem set.&#10;I had forgotten to include 5 when rounding up which caused some tests to fail, otherwise writing out the problem on paper helped me solve this." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for roundSumClass from CodingBat Java Logic-2 Problem set.&#10;I had forgotten to include 5 when rounding up which caused some tests to fail, otherwise writing out the problem on paper helped me solve this." />
   </component>
 </project>
