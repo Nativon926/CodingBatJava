@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/blueTicketClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/sumLimitClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -127,20 +127,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00003" summary="Solution for firstLast6 problems on CodingBat Java Array-1 Problem set.">
-      <created>1798395362042</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1798395362042</updated>
-    </task>
-    <task id="LOCAL-00004" summary="Solution for sameFirstLastClass problems on CodingBat Java Array-1 Problem set.">
-      <created>1798422525168</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1798422525168</updated>
     </task>
     <task id="LOCAL-00005" summary="Solution for makePiClass problems on CodingBat Java Array-1 Problem set.">
       <created>1798422776382</created>
@@ -471,12 +457,24 @@
       <option name="project" value="LOCAL" />
       <updated>1798541345071</updated>
     </task>
-    <option name="localTasksCounter" value="52" />
+    <task id="LOCAL-00052" summary="Solution for blueTicketClass from CodingBat Java Logic-1 Problem set.">
+      <created>1798541656523</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1798541656523</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least.">
+      <created>1798541923466</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1798541923466</updated>
+    </task>
+    <option name="localTasksCounter" value="54" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Created a folder for the CodingBat Java Logic-1 problems and pushing the solution for cigarPartyClass." />
-    <MESSAGE value="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well." />
     <MESSAGE value="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for caughtSpeedingClass complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for sortaSumLogic complete from CodingBat Java Logic-1 Problem set." />
@@ -500,6 +498,8 @@
     <MESSAGE value="Solution for maxMod5Class from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for blueTicketClass from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least." />
   </component>
 </project>
