@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for answerCallClass from CodingBat Java Logic-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/teaPartyClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for fizzStringClass from CodingBat Java Logic-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/fizzStringClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -422,12 +422,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798510711030</updated>
     </task>
-    <option name="localTasksCounter" value="42" />
+    <task id="LOCAL-00042" summary="Solution for teaPartyClass from CodingBat Java Logic-1 Problem set. Did not read the directions clearly enough to realize i needed to return 0 if either of the variables were less than 5 regardless of one of the variables being double the other. Definitely important to understand the context of the problem moving forward before jumping into coding.">
+      <created>1798511858542</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1798511858542</updated>
+    </task>
+    <option name="localTasksCounter" value="43" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for start1Class problem on CodingBat Java Array-1 Problem set." />
-    <MESSAGE value="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for makeMiddleClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for plusTwoClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set." />
@@ -451,6 +456,8 @@
     <MESSAGE value="Solution for nearTenClass from CodingBat Java Logic-1 Problem set.&#10;The solution passed all the tests but looks terrible, I think there was probably a much better way of completing this problem. May look at it again in the future, or when tested with a similar problem consider a different way." />
     <MESSAGE value="Solution for teenSumClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for answerCallClass from CodingBat Java Logic-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for answerCallClass from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for teaPartyClass from CodingBat Java Logic-1 Problem set. Did not read the directions clearly enough to realize i needed to return 0 if either of the variables were less than 5 regardless of one of the variables being double the other. Definitely important to understand the context of the problem moving forward before jumping into coding." />
+    <MESSAGE value="Solution for fizzStringClass from CodingBat Java Logic-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for fizzStringClass from CodingBat Java Logic-1 Problem set." />
   </component>
 </project>
