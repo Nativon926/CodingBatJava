@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for more20Class from CodingBat Java Logic-1 Problem set.&#10;This problem I struggled with because I forgot the order of operations, I was having 1 % 20 happen first instead of ( n - 2) which was messing up the logic! Certainly will need to remember my parenthesis moving forward.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/old35Class.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for old35Class from CodingBat Java Logic-1 Problem set.&#10;Learned the symbol for XOR is ^.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/less20Class.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -387,11 +387,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798508434578</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="Solution for old35Class from CodingBat Java Logic-1 Problem set.&#10;Learned the symbol for XOR is ^.">
+      <created>1798508868861</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1798508868861</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for middleWayClass &amp; makeEndsClass problems on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for no23Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for makeLastClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for double23Class problem on CodingBat Java Array-1 Problem set." />
@@ -416,6 +422,7 @@
     <MESSAGE value="Solution for in1to10 complete from CodingBat Java Logic-1 Problem set.&#10;Struggled with outsideMode being true but being inside the range would return true when it should return false. Had to include !outsideMode to catch that case, unsure if there is a better more precise way." />
     <MESSAGE value="Solution for specialElevenClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for more20Class from CodingBat Java Logic-1 Problem set.&#10;This problem I struggled with because I forgot the order of operations, I was having 1 % 20 happen first instead of ( n - 2) which was messing up the logic! Certainly will need to remember my parenthesis moving forward." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for more20Class from CodingBat Java Logic-1 Problem set.&#10;This problem I struggled with because I forgot the order of operations, I was having 1 % 20 happen first instead of ( n - 2) which was messing up the logic! Certainly will need to remember my parenthesis moving forward." />
+    <MESSAGE value="Solution for old35Class from CodingBat Java Logic-1 Problem set.&#10;Learned the symbol for XOR is ^." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for old35Class from CodingBat Java Logic-1 Problem set.&#10;Learned the symbol for XOR is ^." />
   </component>
 </project>
