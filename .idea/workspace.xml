@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for redTicketClass from CodingBat Java Logic-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/greenTicketClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/blueTicketClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -127,13 +127,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00002" summary="Solution for firstLast6 problems on CodingBat Java Array-1 Problem set.">
-      <created>1798395289574</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1798395289574</updated>
     </task>
     <task id="LOCAL-00003" summary="Solution for firstLast6 problems on CodingBat Java Array-1 Problem set.">
       <created>1798395362042</created>
@@ -471,11 +464,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798541125608</updated>
     </task>
-    <option name="localTasksCounter" value="51" />
+    <task id="LOCAL-00051" summary="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set.">
+      <created>1798541345071</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1798541345071</updated>
+    </task>
+    <option name="localTasksCounter" value="52" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Every problem within the CodingBat Java Array-1" />
     <MESSAGE value="Created a folder for the CodingBat Java Logic-1 problems and pushing the solution for cigarPartyClass." />
     <MESSAGE value="Organized the array1 problems into their own package. &#10;Complete problem and solution for dateFashion within the logic CodingBatJava problems pushed as well." />
     <MESSAGE value="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set." />
@@ -500,6 +499,7 @@
     <MESSAGE value="Solution for withoutDoublesClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for maxMod5Class from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
   </component>
 </project>
