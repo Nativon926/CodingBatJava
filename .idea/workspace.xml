@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/sumLimitClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for sumLimitClass from CodingBat Java Logic-1 Problem set. &#10;I am confused by the question accepting a for anything other than when the sum is not the same digits as a since the question seemed to not want that? But I've surely misunderstood.&#10;All problems from Java Logic-1 set are complete!&#10;Good job!">
+      <change afterPath="$PROJECT_DIR$/src/Logic2/makeBricksClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -127,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00005" summary="Solution for makePiClass problems on CodingBat Java Array-1 Problem set.">
-      <created>1798422776382</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1798422776382</updated>
     </task>
     <task id="LOCAL-00006" summary="Solution for commonEndClass problem on CodingBat Java Array-1 Problem set.">
       <created>1798423257504</created>
@@ -471,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798541923466</updated>
     </task>
-    <option name="localTasksCounter" value="54" />
+    <task id="LOCAL-00054" summary="Solution for sumLimitClass from CodingBat Java Logic-1 Problem set. &#10;I am confused by the question accepting a for anything other than when the sum is not the same digits as a since the question seemed to not want that? But I've surely misunderstood.&#10;All problems from Java Logic-1 set are complete!&#10;Good job!">
+      <created>1798542853563</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1798542853563</updated>
+    </task>
+    <option name="localTasksCounter" value="55" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for caughtSpeedingClass complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for sortaSumLogic complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for love6Class complete from CodingBat Java Logic-1 Problem set.&#10;Had forgotten to include b - a == 6 at first which is important to remember for future problems that differences can be found in two different ways between two numbers while sum can only be made one way." />
@@ -500,6 +500,7 @@
     <MESSAGE value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for blueTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least." />
+    <MESSAGE value="Solution for sumLimitClass from CodingBat Java Logic-1 Problem set. &#10;I am confused by the question accepting a for anything other than when the sum is not the same digits as a since the question seemed to not want that? But I've surely misunderstood.&#10;All problems from Java Logic-1 set are complete!&#10;Good job!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for sumLimitClass from CodingBat Java Logic-1 Problem set. &#10;I am confused by the question accepting a for anything other than when the sum is not the same digits as a since the question seemed to not want that? But I've surely misunderstood.&#10;All problems from Java Logic-1 set are complete!&#10;Good job!" />
   </component>
 </project>
