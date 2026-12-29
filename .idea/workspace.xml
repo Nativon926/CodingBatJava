@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help.">
-      <change afterPath="$PROJECT_DIR$/src/String2/countHiClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for countHiClass from the CodingBat Java String-2 problems.">
+      <change afterPath="$PROJECT_DIR$/src/String2/catDogClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,7 +43,20 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.doubleCharClass">
+  <component name="RunManager" selected="Application.catDogClass">
+    <configuration name="catDogClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String2.catDogClass" />
+      <module name="CodingBatJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="String2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="closeFarClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Logic2.closeFarClass" />
       <module name="CodingBatJava" />
@@ -96,26 +109,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="more20Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Logic1.more20Class" />
-      <module name="CodingBatJava" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Logic1.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.catDogClass" />
         <item itemvalue="Application.doubleCharClass" />
         <item itemvalue="Application.closeFarClass" />
         <item itemvalue="Application.lessBy10Class" />
         <item itemvalue="Application.lastDigitClass" />
-        <item itemvalue="Application.more20Class" />
       </list>
     </recent_temporary>
   </component>
@@ -127,13 +127,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00016" summary="Solution for fix23Class problem on CodingBat Java Array-1 Problem set.">
-      <created>1798463295670</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1798463295670</updated>
     </task>
     <task id="LOCAL-00017" summary="Solution for start1Class problem on CodingBat Java Array-1 Problem set.">
       <created>1798463929741</created>
@@ -471,11 +464,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798581152361</updated>
     </task>
-    <option name="localTasksCounter" value="65" />
+    <task id="LOCAL-00065" summary="Solution for countHiClass from the CodingBat Java String-2 problems.">
+      <created>1798581372949</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1798581372949</updated>
+    </task>
+    <option name="localTasksCounter" value="66" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for answerCallClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for teaPartyClass from CodingBat Java Logic-1 Problem set. Did not read the directions clearly enough to realize i needed to return 0 if either of the variables were less than 5 regardless of one of the variables being double the other. Definitely important to understand the context of the problem moving forward before jumping into coding." />
     <MESSAGE value="Solution for fizzStringClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for twoAsOne from CodingBat Java Logic-1 Problem set." />
@@ -500,6 +499,7 @@
     <MESSAGE value="Solution for evenlySpacedClass from CodingBat Java Logic-2 Problem set.&#10;At first I thought this was going to be an easy problem until I needed to sort the integers first for the small middle max to actually be known for calculations. I had to look it up just to remember exactly how to sort, I know I was probably taught it a million times, and once I figured that out I was able to solve it. Hopefully the next time sorting comes up I'll remember what to do!" />
     <MESSAGE value="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now." />
     <MESSAGE value="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help." />
+    <MESSAGE value="Solution for countHiClass from the CodingBat Java String-2 problems." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for countHiClass from the CodingBat Java String-2 problems." />
   </component>
 </project>
