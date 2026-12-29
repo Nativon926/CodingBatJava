@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for evenlySpacedClass from CodingBat Java Logic-2 Problem set.&#10;At first I thought this was going to be an easy problem until I needed to sort the integers first for the small middle max to actually be known for calculations. I had to look it up just to remember exactly how to sort, I know I was probably taught it a million times, and once I figured that out I was able to solve it. Hopefully the next time sorting comes up I'll remember what to do!">
-      <change afterPath="$PROJECT_DIR$/src/Logic2/makeChocolateClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now.">
+      <change afterPath="$PROJECT_DIR$/src/String2/doubleCharClass.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,7 +44,7 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.closeFarClass">
+  <component name="RunManager" selected="Application.doubleCharClass">
     <configuration name="closeFarClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Logic2.closeFarClass" />
       <module name="CodingBatJava" />
@@ -58,12 +58,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="in1To10Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Logic1.in1To10Class" />
+    <configuration name="doubleCharClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String2.doubleCharClass" />
       <module name="CodingBatJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Logic1.*" />
+          <option name="PATTERN" value="String2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -112,11 +112,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.doubleCharClass" />
         <item itemvalue="Application.closeFarClass" />
         <item itemvalue="Application.lessBy10Class" />
         <item itemvalue="Application.lastDigitClass" />
         <item itemvalue="Application.more20Class" />
-        <item itemvalue="Application.in1To10Class" />
       </list>
     </recent_temporary>
   </component>
@@ -128,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00014" summary="Solution for makeLastClass problem on CodingBat Java Array-1 Problem set.">
-      <created>1798461677072</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1798461677072</updated>
     </task>
     <task id="LOCAL-00015" summary="Solution for double23Class problem on CodingBat Java Array-1 Problem set.">
       <created>1798462812361</created>
@@ -472,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798568881768</updated>
     </task>
-    <option name="localTasksCounter" value="63" />
+    <task id="LOCAL-00063" summary="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now.">
+      <created>1798569998468</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1798569998468</updated>
+    </task>
+    <option name="localTasksCounter" value="64" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for nearTenClass from CodingBat Java Logic-1 Problem set.&#10;The solution passed all the tests but looks terrible, I think there was probably a much better way of completing this problem. May look at it again in the future, or when tested with a similar problem consider a different way." />
     <MESSAGE value="Solution for teenSumClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for answerCallClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for teaPartyClass from CodingBat Java Logic-1 Problem set. Did not read the directions clearly enough to realize i needed to return 0 if either of the variables were less than 5 regardless of one of the variables being double the other. Definitely important to understand the context of the problem moving forward before jumping into coding." />
@@ -501,6 +500,7 @@
     <MESSAGE value="Solution for closeFarClass from CodingBat Java Logic-2 Problem set.&#10;Struggled with this one because i did not read the directions thouroughly enough. I had to read over the test cases to realize what I was missing then reread the question to realize what it was exactly asking." />
     <MESSAGE value="Solution for blackjackClass from CodingBat Java Logic-2 Problem set.&#10;In their solution the compare a and b individually and turn them to zero if they're above 21 since their score doesn't count if it is above 21. It does seem like a cleaner way to solve this problem, but once again you need to introduce variables which may not be the best action if memory needs to be conserved." />
     <MESSAGE value="Solution for evenlySpacedClass from CodingBat Java Logic-2 Problem set.&#10;At first I thought this was going to be an easy problem until I needed to sort the integers first for the small middle max to actually be known for calculations. I had to look it up just to remember exactly how to sort, I know I was probably taught it a million times, and once I figured that out I was able to solve it. Hopefully the next time sorting comes up I'll remember what to do!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for evenlySpacedClass from CodingBat Java Logic-2 Problem set.&#10;At first I thought this was going to be an easy problem until I needed to sort the integers first for the small middle max to actually be known for calculations. I had to look it up just to remember exactly how to sort, I know I was probably taught it a million times, and once I figured that out I was able to solve it. Hopefully the next time sorting comes up I'll remember what to do!" />
+    <MESSAGE value="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now." />
   </component>
 </project>
