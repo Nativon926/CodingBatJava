@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for sortaSumLogic complete from CodingBat Java Logic-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/alarmClockClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Logic1/love6Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for love6Class complete from CodingBat Java Logic-1 Problem set.&#10;Had forgotten to include b - a == 6 at first which is important to remember for future problems that differences can be found in two different ways between two numbers while sum can only be made one way.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/in1To10Class.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,7 +43,7 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.dateFashionClass">
+  <component name="RunManager" selected="Application.in1To10Class">
     <configuration name="cigarPartyClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Logic1.cigarPartyClass" />
       <module name="CodingBatJava" />
@@ -72,9 +70,15 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="frontPieceClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Array1.frontPieceClass" />
+    <configuration name="in1To10Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Logic1.in1To10Class" />
       <module name="CodingBatJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Logic1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -108,11 +112,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.in1To10Class" />
         <item itemvalue="Application.dateFashionClass" />
         <item itemvalue="Application.cigarPartyClass" />
         <item itemvalue="Application.make2Class" />
         <item itemvalue="Application.unlucky1Class" />
-        <item itemvalue="Application.frontPieceClass" />
       </list>
     </recent_temporary>
   </component>
@@ -349,11 +353,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798490001940</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="Solution for love6Class complete from CodingBat Java Logic-1 Problem set.&#10;Had forgotten to include b - a == 6 at first which is important to remember for future problems that differences can be found in two different ways between two numbers while sum can only be made one way.">
+      <created>1798506790903</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1798506790903</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for rotateLeft3Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for reverse3Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for maxEnd3Class problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for sum2Class problem on CodingBat Java Array-1 Problem set." />
@@ -378,6 +388,7 @@
     <MESSAGE value="Solution for squirrelPlay complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for caughtSpeedingClass complete from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for sortaSumLogic complete from CodingBat Java Logic-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for sortaSumLogic complete from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for love6Class complete from CodingBat Java Logic-1 Problem set.&#10;Had forgotten to include b - a == 6 at first which is important to remember for future problems that differences can be found in two different ways between two numbers while sum can only be made one way." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for love6Class complete from CodingBat Java Logic-1 Problem set.&#10;Had forgotten to include b - a == 6 at first which is important to remember for future problems that differences can be found in two different ways between two numbers while sum can only be made one way." />
   </component>
 </project>
