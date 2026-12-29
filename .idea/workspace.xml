@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now.">
-      <change afterPath="$PROJECT_DIR$/src/String2/doubleCharClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help.">
+      <change afterPath="$PROJECT_DIR$/src/String2/countHiClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -128,13 +127,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00015" summary="Solution for double23Class problem on CodingBat Java Array-1 Problem set.">
-      <created>1798462812361</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1798462812361</updated>
     </task>
     <task id="LOCAL-00016" summary="Solution for fix23Class problem on CodingBat Java Array-1 Problem set.">
       <created>1798463295670</created>
@@ -472,11 +464,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798569998468</updated>
     </task>
-    <option name="localTasksCounter" value="64" />
+    <task id="LOCAL-00064" summary="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help.">
+      <created>1798581152361</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1798581152361</updated>
+    </task>
+    <option name="localTasksCounter" value="65" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for teenSumClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for answerCallClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for teaPartyClass from CodingBat Java Logic-1 Problem set. Did not read the directions clearly enough to realize i needed to return 0 if either of the variables were less than 5 regardless of one of the variables being double the other. Definitely important to understand the context of the problem moving forward before jumping into coding." />
     <MESSAGE value="Solution for fizzStringClass from CodingBat Java Logic-1 Problem set." />
@@ -501,6 +499,7 @@
     <MESSAGE value="Solution for blackjackClass from CodingBat Java Logic-2 Problem set.&#10;In their solution the compare a and b individually and turn them to zero if they're above 21 since their score doesn't count if it is above 21. It does seem like a cleaner way to solve this problem, but once again you need to introduce variables which may not be the best action if memory needs to be conserved." />
     <MESSAGE value="Solution for evenlySpacedClass from CodingBat Java Logic-2 Problem set.&#10;At first I thought this was going to be an easy problem until I needed to sort the integers first for the small middle max to actually be known for calculations. I had to look it up just to remember exactly how to sort, I know I was probably taught it a million times, and once I figured that out I was able to solve it. Hopefully the next time sorting comes up I'll remember what to do!" />
     <MESSAGE value="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for makeChocolateClass from CodingBat Java Logic-2 Problem set.&#10;I almost gave up in the middle of the problem, but I decomposed the problem and really considered what needed to happen with goal and big for the correct amount of small to be discovered. &#10;Taking the time to write out the math and follow the steps has been the most helpful problem solving technique for me as of late. And not letting myself get frustrated or give up as well!!&#10;The logic-2 problems for the codingbat java website are all complete now." />
+    <MESSAGE value="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for doubleCharClass from the CodingBat Java String-2 problems. Struggled with remembering String methods, but pulled up a reference to help." />
   </component>
 </project>
