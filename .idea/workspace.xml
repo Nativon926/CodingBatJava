@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for lastDigitclass from CodingBat Java Logic-1 Problem set.">
-      <change afterPath="$PROJECT_DIR$/src/Logic1/lessBy10Class.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for lessBy10Class from CodingBat Java Logic-1 Problem set.&#10;Had issues with the math and trying to solve the problem incorrectly.&#10;I need to practice the math on paper first and prove it works before I code it.">
+      <change afterPath="$PROJECT_DIR$/src/Logic1/withoutDoublesClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -451,11 +450,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798539733435</updated>
     </task>
-    <option name="localTasksCounter" value="47" />
+    <task id="LOCAL-00047" summary="Solution for lessBy10Class from CodingBat Java Logic-1 Problem set.&#10;Had issues with the math and trying to solve the problem incorrectly.&#10;I need to practice the math on paper first and prove it works before I code it.">
+      <created>1798540427889</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1798540427889</updated>
+    </task>
+    <option name="localTasksCounter" value="48" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set." />
     <MESSAGE value="Solution for unlucky1Class problem on CodingBat Java Array-1 Problem set.&#10;&#10;I am unsure if this is the actual solution due to the outside of the front 2 or last two position is hardcoded in. &#10;&#10;I may return to try a different position.&#10;I misunderstood what the question was asking at first which resulted in this." />
     <MESSAGE value="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!" />
@@ -480,6 +485,7 @@
     <MESSAGE value="Solution for inOrderclass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for inOrderEqualclass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for lastDigitclass from CodingBat Java Logic-1 Problem set." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for lastDigitclass from CodingBat Java Logic-1 Problem set." />
+    <MESSAGE value="Solution for lessBy10Class from CodingBat Java Logic-1 Problem set.&#10;Had issues with the math and trying to solve the problem incorrectly.&#10;I need to practice the math on paper first and prove it works before I code it." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for lessBy10Class from CodingBat Java Logic-1 Problem set.&#10;Had issues with the math and trying to solve the problem incorrectly.&#10;I need to practice the math on paper first and prove it works before I code it." />
   </component>
 </project>
