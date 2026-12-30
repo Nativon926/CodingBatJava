@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution.">
-      <change afterPath="$PROJECT_DIR$/src/String2/repeatSeparatorClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for repeatSeparatorClass. Added some comments to the code to explain my logic behind my code.">
+      <change afterPath="$PROJECT_DIR$/src/String2/prefixAgainClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,7 +44,7 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.repeatFrontClass">
+  <component name="RunManager" selected="Application.prefixAgainClass">
     <configuration name="catDogClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="String2.catDogClass" />
       <module name="CodingBatJava" />
@@ -57,8 +58,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="doubleCharClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="String2.doubleCharClass" />
+    <configuration name="prefixAgainClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String2.prefixAgainClass" />
       <module name="CodingBatJava" />
       <extension name="coverage">
         <pattern>
@@ -111,11 +112,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.prefixAgainClass" />
         <item itemvalue="Application.repeatFrontClass" />
         <item itemvalue="Application.repeatEndClass" />
         <item itemvalue="Application.xyzThereClass" />
         <item itemvalue="Application.catDogClass" />
-        <item itemvalue="Application.doubleCharClass" />
       </list>
     </recent_temporary>
   </component>
@@ -127,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00026" summary="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!">
-      <created>1798486772452</created>
-      <option name="number" value="00026" />
-      <option name="presentableId" value="LOCAL-00026" />
-      <option name="project" value="LOCAL" />
-      <updated>1798486772452</updated>
     </task>
     <task id="LOCAL-00027" summary="Every problem within the CodingBat Java Array-1">
       <created>1798487963472</created>
@@ -471,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798636502672</updated>
     </task>
-    <option name="localTasksCounter" value="75" />
+    <task id="LOCAL-00075" summary="My solution for repeatSeparatorClass. Added some comments to the code to explain my logic behind my code.">
+      <created>1798636815157</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1798636815157</updated>
+    </task>
+    <option name="localTasksCounter" value="76" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for blueTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for shareDigitClass from CodingBat Java Logic-1 Problem set. Split up the if statements onto their own lines just to be able to easily distinguish that each case was considered. I think it improved readability a little at least." />
@@ -500,6 +500,7 @@
     <MESSAGE value="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems." />
     <MESSAGE value="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming." />
     <MESSAGE value="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution." />
-    <option name="LAST_COMMIT_MESSAGE" value="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution." />
+    <MESSAGE value="My solution for repeatSeparatorClass. Added some comments to the code to explain my logic behind my code." />
+    <option name="LAST_COMMIT_MESSAGE" value="My solution for repeatSeparatorClass. Added some comments to the code to explain my logic behind my code." />
   </component>
 </project>
