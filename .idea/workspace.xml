@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for endOtherClass from the CodingBat Java String-2 problems.&#10;Decided to use the &quot;endsWith()&quot; method to solve this problem. I'm not sure if that was appropriate, but my compilier always recommends it over suing substring so I thought I'd try it out. Definitely much more simpler and less brain power used!">
-      <change afterPath="$PROJECT_DIR$/src/String2/xyzThereClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Working on the solution for xyzThereClass. Working through the problem, but decided to start over to consider a different avenue so wanted to commit what I have for now before I make a mess of it all.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/String2/xyzThereClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/String2/xyzThereClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -128,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00019" summary="Solution for makeMiddleClass problem on CodingBat Java Array-1 Problem set.">
-      <created>1798464980814</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
-      <option name="project" value="LOCAL" />
-      <updated>1798464980814</updated>
     </task>
     <task id="LOCAL-00020" summary="Solution for plusTwoClass problem on CodingBat Java Array-1 Problem set.">
       <created>1798465206053</created>
@@ -472,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798591740005</updated>
     </task>
-    <option name="localTasksCounter" value="68" />
+    <task id="LOCAL-00068" summary="Working on the solution for xyzThereClass. Working through the problem, but decided to start over to consider a different avenue so wanted to commit what I have for now before I make a mess of it all.">
+      <created>1798592546334</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1798592546334</updated>
+    </task>
+    <option name="localTasksCounter" value="69" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for twoAsOne from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for inOrderclass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for inOrderEqualclass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for lastDigitclass from CodingBat Java Logic-1 Problem set." />
@@ -501,6 +500,7 @@
     <MESSAGE value="Solution for countHiClass from the CodingBat Java String-2 problems." />
     <MESSAGE value="Solution for countCodeClass from the CodingBat Java String-2 problems.&#10;Having issues with the method .CharAt() and need to learn how it works because it's not acting how i expect it to." />
     <MESSAGE value="Solution for endOtherClass from the CodingBat Java String-2 problems.&#10;Decided to use the &quot;endsWith()&quot; method to solve this problem. I'm not sure if that was appropriate, but my compilier always recommends it over suing substring so I thought I'd try it out. Definitely much more simpler and less brain power used!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for endOtherClass from the CodingBat Java String-2 problems.&#10;Decided to use the &quot;endsWith()&quot; method to solve this problem. I'm not sure if that was appropriate, but my compilier always recommends it over suing substring so I thought I'd try it out. Definitely much more simpler and less brain power used!" />
+    <MESSAGE value="Working on the solution for xyzThereClass. Working through the problem, but decided to start over to consider a different avenue so wanted to commit what I have for now before I make a mess of it all." />
+    <option name="LAST_COMMIT_MESSAGE" value="Working on the solution for xyzThereClass. Working through the problem, but decided to start over to consider a different avenue so wanted to commit what I have for now before I make a mess of it all." />
   </component>
 </project>
