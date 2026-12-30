@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for bobThereClass problem. Was able to get this one right away! Happy that str.substring.length() works.">
-      <change afterPath="$PROJECT_DIR$/src/String2/xyBalanceClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems.">
+      <change afterPath="$PROJECT_DIR$/src/String2/mixStringClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String2/repeatEndClass.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,7 +45,7 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.xyzThereClass">
+  <component name="RunManager" selected="Application.repeatEndClass">
     <configuration name="catDogClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="String2.catDogClass" />
       <module name="CodingBatJava" />
@@ -84,12 +85,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="lessBy10Class" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Logic1.lessBy10Class" />
+    <configuration name="repeatEndClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String2.repeatEndClass" />
       <module name="CodingBatJava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Logic1.*" />
+          <option name="PATTERN" value="String2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -112,11 +113,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.repeatEndClass" />
         <item itemvalue="Application.xyzThereClass" />
         <item itemvalue="Application.catDogClass" />
         <item itemvalue="Application.doubleCharClass" />
         <item itemvalue="Application.closeFarClass" />
-        <item itemvalue="Application.lessBy10Class" />
       </list>
     </recent_temporary>
   </component>
@@ -128,13 +129,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00023" summary="Solution for maxTripleClass problem on CodingBat Java Array-1 Problem set.">
-      <created>1798467217780</created>
-      <option name="number" value="00023" />
-      <option name="presentableId" value="LOCAL-00023" />
-      <option name="project" value="LOCAL" />
-      <updated>1798467217780</updated>
     </task>
     <task id="LOCAL-00024" summary="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set.">
       <created>1798470148493</created>
@@ -472,11 +466,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798594392021</updated>
     </task>
-    <option name="localTasksCounter" value="72" />
+    <task id="LOCAL-00072" summary="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems.">
+      <created>1798594950443</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1798594950443</updated>
+    </task>
+    <option name="localTasksCounter" value="73" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for lessBy10Class from CodingBat Java Logic-1 Problem set.&#10;Had issues with the math and trying to solve the problem incorrectly.&#10;I need to practice the math on paper first and prove it works before I code it." />
     <MESSAGE value="Solution for withoutDoublesClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for maxMod5Class from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
@@ -501,6 +501,7 @@
     <MESSAGE value="Working on the solution for xyzThereClass.&#10;About to change the return statements to evaluations instead to allow to loop to continue even if it finds a &quot;.xyz&quot; as there may be an approved &quot;xyz&quot; after it." />
     <MESSAGE value="Solution for xyzTwo java string-2 problem. &#10;I had to look up the solution, I was getting far to confused with what was happening in my own spaghetti code. This solution is much cleaner, and does basically what I was trying to do." />
     <MESSAGE value="Solution for bobThereClass problem. Was able to get this one right away! Happy that str.substring.length() works." />
-    <option name="LAST_COMMIT_MESSAGE" value="Solution for bobThereClass problem. Was able to get this one right away! Happy that str.substring.length() works." />
+    <MESSAGE value="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems." />
+    <option name="LAST_COMMIT_MESSAGE" value="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems." />
   </component>
 </project>
