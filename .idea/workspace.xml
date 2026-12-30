@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Working on the solution for xyzThereClass.&#10;About to change the return statements to evaluations instead to allow to loop to continue even if it finds a &quot;.xyz&quot; as there may be an approved &quot;xyz&quot; after it.">
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for xyzTwo java string-2 problem. &#10;I had to look up the solution, I was getting far to confused with what was happening in my own spaghetti code. This solution is much cleaner, and does basically what I was trying to do.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/String2/xyzThereClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/String2/xyzThereClass.java" afterDir="false" />
     </list>
@@ -128,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00021" summary="Solution for swapEndsClass problem on CodingBat Java Array-1 Problem set.">
-      <created>1798465506088</created>
-      <option name="number" value="00021" />
-      <option name="presentableId" value="LOCAL-00021" />
-      <option name="project" value="LOCAL" />
-      <updated>1798465506088</updated>
     </task>
     <task id="LOCAL-00022" summary="Solution for midThreeClass problem on CodingBat Java Array-1 Problem set.">
       <created>1798466605288</created>
@@ -472,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798593216972</updated>
     </task>
-    <option name="localTasksCounter" value="70" />
+    <task id="LOCAL-00070" summary="Solution for xyzTwo java string-2 problem. &#10;I had to look up the solution, I was getting far to confused with what was happening in my own spaghetti code. This solution is much cleaner, and does basically what I was trying to do.">
+      <created>1798593979245</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1798593979245</updated>
+    </task>
+    <option name="localTasksCounter" value="71" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for inOrderEqualclass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for lastDigitclass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for lessBy10Class from CodingBat Java Logic-1 Problem set.&#10;Had issues with the math and trying to solve the problem incorrectly.&#10;I need to practice the math on paper first and prove it works before I code it." />
     <MESSAGE value="Solution for withoutDoublesClass from CodingBat Java Logic-1 Problem set." />
@@ -501,6 +500,7 @@
     <MESSAGE value="Solution for endOtherClass from the CodingBat Java String-2 problems.&#10;Decided to use the &quot;endsWith()&quot; method to solve this problem. I'm not sure if that was appropriate, but my compilier always recommends it over suing substring so I thought I'd try it out. Definitely much more simpler and less brain power used!" />
     <MESSAGE value="Working on the solution for xyzThereClass. Working through the problem, but decided to start over to consider a different avenue so wanted to commit what I have for now before I make a mess of it all." />
     <MESSAGE value="Working on the solution for xyzThereClass.&#10;About to change the return statements to evaluations instead to allow to loop to continue even if it finds a &quot;.xyz&quot; as there may be an approved &quot;xyz&quot; after it." />
-    <option name="LAST_COMMIT_MESSAGE" value="Working on the solution for xyzThereClass.&#10;About to change the return statements to evaluations instead to allow to loop to continue even if it finds a &quot;.xyz&quot; as there may be an approved &quot;xyz&quot; after it." />
+    <MESSAGE value="Solution for xyzTwo java string-2 problem. &#10;I had to look up the solution, I was getting far to confused with what was happening in my own spaghetti code. This solution is much cleaner, and does basically what I was trying to do." />
+    <option name="LAST_COMMIT_MESSAGE" value="Solution for xyzTwo java string-2 problem. &#10;I had to look up the solution, I was getting far to confused with what was happening in my own spaghetti code. This solution is much cleaner, and does basically what I was trying to do." />
   </component>
 </project>
