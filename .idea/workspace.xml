@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="Solution for countHiClass from the CodingBat Java String-2 problems.">
-      <change afterPath="$PROJECT_DIR$/src/String2/catDogClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/String2/countCodeClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -127,13 +127,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00017" summary="Solution for start1Class problem on CodingBat Java Array-1 Problem set.">
-      <created>1798463929741</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1798463929741</updated>
     </task>
     <task id="LOCAL-00018" summary="Solution for biggerTwoClass problem on CodingBat Java Array-1 Problem set.">
       <created>1798464462489</created>
@@ -471,7 +464,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798581372949</updated>
     </task>
-    <option name="localTasksCounter" value="66" />
+    <task id="LOCAL-00066" summary="Solution for countCodeClass from the CodingBat Java String-2 problems.&#10;Having issues with the method .CharAt() and need to learn how it works because it's not acting how i expect it to.">
+      <created>1798591464173</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1798591464173</updated>
+    </task>
+    <option name="localTasksCounter" value="67" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
