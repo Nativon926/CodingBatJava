@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming.">
-      <change afterPath="$PROJECT_DIR$/src/String2/repeatFrontClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution.">
+      <change afterPath="$PROJECT_DIR$/src/String2/repeatSeparatorClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -128,13 +127,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00025" summary="Solution for unlucky1Class problem on CodingBat Java Array-1 Problem set.&#10;&#10;I am unsure if this is the actual solution due to the outside of the front 2 or last two position is hardcoded in. &#10;&#10;I may return to try a different position.&#10;I misunderstood what the question was asking at first which resulted in this.">
-      <created>1798472755625</created>
-      <option name="number" value="00025" />
-      <option name="presentableId" value="LOCAL-00025" />
-      <option name="project" value="LOCAL" />
-      <updated>1798472755625</updated>
     </task>
     <task id="LOCAL-00026" summary="Solution for make2Class. This one took some taking apart to see what exactly the problem was asking. Taking case by case allowed me to discover how to solve the problem. Very fun!">
       <created>1798486772452</created>
@@ -472,11 +464,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798633732443</updated>
     </task>
-    <option name="localTasksCounter" value="74" />
+    <task id="LOCAL-00074" summary="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution.">
+      <created>1798636502672</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1798636502672</updated>
+    </task>
+    <option name="localTasksCounter" value="75" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for maxMod5Class from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for blueTicketClass from CodingBat Java Logic-1 Problem set." />
@@ -501,6 +499,7 @@
     <MESSAGE value="Solution for bobThereClass problem. Was able to get this one right away! Happy that str.substring.length() works." />
     <MESSAGE value="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems." />
     <MESSAGE value="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming." />
-    <option name="LAST_COMMIT_MESSAGE" value="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming." />
+    <MESSAGE value="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution." />
+    <option name="LAST_COMMIT_MESSAGE" value="My solution for repeatFrontClass. I'm unsure if it was necessary to create a variable for max but it allowed me to come to this solution." />
   </component>
 </project>
