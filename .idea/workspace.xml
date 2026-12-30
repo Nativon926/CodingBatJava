@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems.">
-      <change afterPath="$PROJECT_DIR$/src/String2/mixStringClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/String2/repeatEndClass.java" afterDir="false" />
+    <list default="true" id="a8970d16-1d85-4e34-a75f-11ca97b6cbeb" name="Changes" comment="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming.">
+      <change afterPath="$PROJECT_DIR$/src/String2/repeatFrontClass.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -45,26 +44,13 @@
       <recent name="C:\Users\sgerm\Documents\Personal Java Projects\CodingBat\Array1\firstLast6\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.repeatEndClass">
+  <component name="RunManager" selected="Application.repeatFrontClass">
     <configuration name="catDogClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="String2.catDogClass" />
       <module name="CodingBatJava" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="String2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="closeFarClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Logic2.closeFarClass" />
-      <module name="CodingBatJava" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Logic2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -98,6 +84,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="repeatFrontClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="String2.repeatFrontClass" />
+      <module name="CodingBatJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="String2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="xyzThereClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="String2.xyzThereClass" />
       <module name="CodingBatJava" />
@@ -113,11 +112,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.repeatFrontClass" />
         <item itemvalue="Application.repeatEndClass" />
         <item itemvalue="Application.xyzThereClass" />
         <item itemvalue="Application.catDogClass" />
         <item itemvalue="Application.doubleCharClass" />
-        <item itemvalue="Application.closeFarClass" />
       </list>
     </recent_temporary>
   </component>
@@ -129,13 +128,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1798394900952</updated>
-    </task>
-    <task id="LOCAL-00024" summary="Solution for frontPieceClass problem on CodingBat Java Array-1 Problem set.">
-      <created>1798470148493</created>
-      <option name="number" value="00024" />
-      <option name="presentableId" value="LOCAL-00024" />
-      <option name="project" value="LOCAL" />
-      <updated>1798470148493</updated>
     </task>
     <task id="LOCAL-00025" summary="Solution for unlucky1Class problem on CodingBat Java Array-1 Problem set.&#10;&#10;I am unsure if this is the actual solution due to the outside of the front 2 or last two position is hardcoded in. &#10;&#10;I may return to try a different position.&#10;I misunderstood what the question was asking at first which resulted in this.">
       <created>1798472755625</created>
@@ -473,11 +465,17 @@
       <option name="project" value="LOCAL" />
       <updated>1798594950443</updated>
     </task>
-    <option name="localTasksCounter" value="73" />
+    <task id="LOCAL-00073" summary="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming.">
+      <created>1798633732443</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1798633732443</updated>
+    </task>
+    <option name="localTasksCounter" value="74" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Solution for withoutDoublesClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for maxMod5Class from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for redTicketClass from CodingBat Java Logic-1 Problem set." />
     <MESSAGE value="Solution for greenTicketClass from CodingBat Java Logic-1 Problem set." />
@@ -502,6 +500,7 @@
     <MESSAGE value="Solution for xyzTwo java string-2 problem. &#10;I had to look up the solution, I was getting far to confused with what was happening in my own spaghetti code. This solution is much cleaner, and does basically what I was trying to do." />
     <MESSAGE value="Solution for bobThereClass problem. Was able to get this one right away! Happy that str.substring.length() works." />
     <MESSAGE value="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems." />
-    <option name="LAST_COMMIT_MESSAGE" value="My solution for xyBalanceClass. It may have been better to go reverse through the string and if an x is found before a y, return false as the codingBat example shows. I'll try to keep this approach in mind with other problems." />
+    <MESSAGE value="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming." />
+    <option name="LAST_COMMIT_MESSAGE" value="My solution for repeatEndClass. This one was easier to solve once I broke the problem into steps and solved those steps one at a time, such as find the last part of the string, then add that last part ends times to a new string. Less overwhelming." />
   </component>
 </project>
